@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — AI Secretary</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #1a1a2e; line-height: 1.7; }
+    .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 40px 20px; text-align: center; }
+    .header h1 { font-size: 32px; margin-bottom: 8px; }
+    .header p { opacity: 0.8; }
+    .header a { color: white; }
+    .content { max-width: 800px; margin: 0 auto; padding: 40px 20px 80px; }
+    h2 { font-size: 22px; color: #6C63FF; margin: 32px 0 12px; }
+    h3 { font-size: 18px; margin: 20px 0 8px; color: #374151; }
+    p { margin-bottom: 12px; color: #374151; }
+    ul { margin: 8px 0 16px 24px; }
+    li { margin-bottom: 6px; color: #374151; }
+    .back { display: inline-block; margin-top: 20px; padding: 8px 16px; background: rgba(255,255,255,0.2); border-radius: 8px; color: white; text-decoration: none; }
+    .footer { background: #1a1a2e; color: rgba(255,255,255,0.5); padding: 24px; text-align: center; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <a href="/" class="back">← Back to Home</a>
+    <h1>🔒 Privacy Policy</h1>
+    <p>Last updated: May 2026 | Version 1.1.0</p>
+  </div>
+  <div class="content">
+    <h2>1. Introduction</h2>
+    <p>AI Secretary ("we", "us", "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and protect your information when you use our AI-powered scheduling service, including our mobile application and associated backend services.</p>
+    <p>By creating an account and using AI Secretary, you agree to the collection and use of information in accordance with this policy.</p>
+
+    <h2>2. Information We Collect</h2>
+    <h3>Business Information (provided at registration):</h3>
+    <ul>
+      <li>Business name, owner name, and contact details</li>
+      <li>Email address and password (hashed with bcrypt, never stored in plaintext)</li>
+      <li>Business type, services offered, operating hours, and pricing</li>
+      <li>Website URL and AI business context description</li>
+      <li>Service area and special policies you choose to provide</li>
+    </ul>
+    <h3>Customer Data (collected through AI interactions on your behalf):</h3>
+    <ul>
+      <li>Customer names and phone numbers</li>
+      <li>Appointment details, dates, times, and service preferences</li>
+      <li>Call and SMS transcripts from AI-handled conversations</li>
+      <li>Conversation history between your customers and your AI assistant</li>
+    </ul>
+    <h3>Technical Data:</h3>
+    <ul>
+      <li>Device push notification tokens</li>
+      <li>JWT authentication tokens (stored in device SecureStore/Keychain)</li>
+      <li>App usage data and crash reports</li>
+      <li>IP addresses and access logs (retained for 90 days)</li>
+    </ul>
+
+    <h2>3. How We Use Your Information</h2>
+    <p>We use your information to:</p>
+    <ul>
+      <li>Power the AI scheduling assistant to answer calls and SMS on your behalf</li>
+      <li>Book, confirm, reschedule, and remind customers of appointments</li>
+      <li>Send you push notifications about new bookings, messages, and activity</li>
+      <li>Authenticate your account and maintain session security</li>
+      <li>Provide customer support when you contact us</li>
+      <li>Improve our AI models and overall service quality</li>
+      <li>Comply with legal obligations and enforce our terms</li>
+      <li>Send transactional emails (verification codes, password resets)</li>
+    </ul>
+    <p><strong>We do NOT:</strong></p>
+    <ul>
+      <li>Sell your personal data or your customers' data to any third parties</li>
+      <li>Use your data or your customers' data for advertising purposes</li>
+      <li>Share customer data with other businesses using AI Secretary</li>
+      <li>Train AI models on private conversation content without explicit consent</li>
+      <li>Use your data for any purpose not described in this policy</li>
+    </ul>
+
+    <h2>4. AI Subprocessors</h2>
+    <p>We send limited data to the following trusted providers solely to deliver the service. None use your data for their own training or purposes:</p>
+    <ul>
+      <li><strong>Anthropic (Claude AI)</strong> — processes conversation messages to generate scheduling responses. Data sent: conversation content only. Training use: none.</li>
+      <li><strong>Twilio</strong> — handles all voice calls and SMS communications. Data sent: phone numbers and message content.</li>
+      <li><strong>Railway</strong> — hosts our backend infrastructure and PostgreSQL database.</li>
+      <li><strong>Expo</strong> — sends push notifications to your mobile device. Data sent: device push token only.</li>
+      <li><strong>Resend</strong> — sends transactional emails. Data sent: email address and message content.</li>
+    </ul>
+    <p>You have the right to object to the use of any specific subprocessor. Contact us at <a href="mailto:privacy@ai-secretary.com">privacy@ai-secretary.com</a>.</p>
+
+    <h2>5. Customer Data & Your Responsibilities</h2>
+    <p>As a business using AI Secretary, you are a data controller for your customers' personal information. Customer data is processed under:</p>
+    <ul>
+      <li>Legitimate interest — providing the scheduling service your customers requested</li>
+      <li>Contractual necessity — completing the booking your customers initiated</li>
+    </ul>
+    <p>We provide tools to support compliance but businesses remain responsible for their specific legal obligations in their jurisdiction.</p>
+
+    <h2>6. Lawful Basis for Processing Your Data</h2>
+    <ul>
+      <li>Contract performance — to provide the service you signed up for</li>
+      <li>Legitimate interests — to improve our service and prevent fraud</li>
+      <li>Legal obligation — to comply with applicable laws</li>
+      <li>Consent — for any optional marketing communications</li>
+    </ul>
+
+    <h2>7. Data Storage & Security</h2>
+    <ul>
+      <li>All data encrypted in transit using TLS 1.3</li>
+      <li>Passwords hashed using bcrypt with 12 salt rounds</li>
+      <li>JWT tokens stored in device SecureStore (iOS Keychain / Android Keystore)</li>
+      <li>Database hosted on Railway with access controls</li>
+      <li>Auth endpoints protected with rate limiting (10 requests per 15 minutes per IP)</li>
+      <li>Regular security reviews conducted</li>
+    </ul>
+
+    <h2>8. Data Retention</h2>
+    <ul>
+      <li>Active account data: retained while your subscription is active</li>
+      <li>Conversation transcripts: 12 months from date of conversation</li>
+      <li>Appointment records: 24 months for business record-keeping</li>
+      <li>Push notification tokens: deleted immediately on logout or account deletion</li>
+      <li>After account deletion: all personal data removed within 30 days</li>
+      <li>IP access logs: retained for 90 days then purged</li>
+    </ul>
+
+    <h2>9. International Data Transfers</h2>
+    <p>Your data may be processed in:</p>
+    <ul>
+      <li>United States — Railway hosting, Anthropic AI processing, Resend email</li>
+      <li>Ireland/EU — Twilio EU infrastructure where available</li>
+    </ul>
+    <p>All transfers outside the EEA are protected by Standard Contractual Clauses approved by the European Commission.</p>
+
+    <h2>10. Contact</h2>
+    <p>Privacy questions and data requests: <a href="mailto:privacy@ai-secretary.com">privacy@ai-secretary.com</a></p>
+    <p>General support: <a href="mailto:support@ai-secretary.com">support@ai-secretary.com</a></p>
+  </div>
+  <div class="footer">&copy; 2026 AI Secretary by Natashapp. All rights reserved.</div>
+</body>
+</html>

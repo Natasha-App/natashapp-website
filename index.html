@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Secretary — Never Miss a Call Again</title>
+  <meta name="description" content="AI-powered scheduling assistant for home service businesses. Answer every call, book every appointment, 24/7.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #1a1a2e; }
+    a { color: #6C63FF; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .hero {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+      min-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-emoji { font-size: 80px; margin-bottom: 24px; }
+    .hero h1 { font-size: 48px; font-weight: 800; margin-bottom: 16px; }
+    .hero p { font-size: 20px; opacity: 0.9; max-width: 600px; line-height: 1.6; margin-bottom: 40px; }
+    .hero-features { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; margin-bottom: 48px; max-width: 700px; }
+    .hero-feature {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(10px);
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 500;
+    }
+    .cta-buttons { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+    .btn {
+      padding: 16px 36px;
+      border-radius: 12px;
+      font-size: 18px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.2s;
+      display: inline-block;
+    }
+    .btn:hover { transform: translateY(-2px); text-decoration: none; }
+    .btn-white { background: white; color: #6C63FF; }
+    .btn-outline { background: transparent; color: white; border: 2px solid white; }
+
+    .features {
+      padding: 80px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+    .features h2 { font-size: 36px; text-align: center; margin-bottom: 48px; color: #1a1a2e; }
+    .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; }
+    .feature-card {
+      background: #f9fafb;
+      border-radius: 16px;
+      padding: 32px;
+      text-align: center;
+    }
+    .feature-card .icon { font-size: 48px; margin-bottom: 16px; }
+    .feature-card h3 { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
+    .feature-card p { color: #6b7280; line-height: 1.6; }
+
+    .pricing {
+      padding: 80px 20px;
+      background: #f9fafb;
+    }
+    .pricing h2 { font-size: 36px; text-align: center; margin-bottom: 48px; }
+    .pricing-cards { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; max-width: 900px; margin: 0 auto; }
+    .pricing-card {
+      background: white;
+      border-radius: 16px;
+      padding: 32px;
+      flex: 1;
+      min-width: 260px;
+      max-width: 400px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+    .pricing-card.featured { border: 3px solid #6C63FF; }
+    .pricing-card h3 { font-size: 22px; margin-bottom: 8px; }
+    .pricing-card .price { font-size: 42px; font-weight: 800; color: #6C63FF; margin: 16px 0; }
+    .pricing-card .price span { font-size: 16px; font-weight: 400; color: #6b7280; }
+    .pricing-card ul { list-style: none; text-align: left; margin: 24px 0; }
+    .pricing-card ul li { padding: 8px 0; color: #374151; }
+    .pricing-card ul li::before { content: '✓ '; color: #6C63FF; font-weight: 700; }
+
+    .footer {
+      background: #1a1a2e;
+      color: white;
+      padding: 48px 20px;
+      text-align: center;
+    }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 24px; justify-content: center; margin-bottom: 24px; }
+    .footer-links a { color: rgba(255,255,255,0.7); font-size: 14px; }
+    .footer-links a:hover { color: white; }
+    .footer p { color: rgba(255,255,255,0.5); font-size: 13px; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 32px; }
+      .hero p { font-size: 17px; }
+      .btn { padding: 14px 28px; font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-emoji">🤖</div>
+    <h1>AI Secretary</h1>
+    <p>Never miss a call again. Your AI assistant answers every call, books every appointment, and sends you instant notifications — 24/7.</p>
+    <div class="hero-features">
+      <div class="hero-feature">📞 Answers every call</div>
+      <div class="hero-feature">📅 Books appointments</div>
+      <div class="hero-feature">💬 Handles SMS</div>
+      <div class="hero-feature">🔔 Instant notifications</div>
+    </div>
+    <div class="cta-buttons">
+      <a href="#pricing" class="btn btn-white">Start Free Trial</a>
+      <a href="#features" class="btn btn-outline">Learn More</a>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <h2>Built for Busy Professionals</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="icon">📞</div>
+        <h3>Never Miss a Call</h3>
+        <p>Your AI answers every inbound call, collects customer details, and books appointments while you're on the job.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">💬</div>
+        <h3>Smart SMS Handling</h3>
+        <p>Automatically respond to text messages, answer questions about your services, and schedule appointments via SMS.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">📅</div>
+        <h3>Calendar Sync</h3>
+        <p>Connects to Google Calendar. Every booking appears instantly. No double-bookings, no conflicts.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">🔔</div>
+        <h3>Instant Notifications</h3>
+        <p>Get push notifications the moment a new appointment is booked, rescheduled, or cancelled.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">🤖</div>
+        <h3>Your AI, Your Business</h3>
+        <p>Tell the AI about your services, pricing, and policies. It answers customer questions accurately using your business context.</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">📱</div>
+        <h3>Mobile Dashboard</h3>
+        <p>Manage everything from your phone. View appointments, conversations, leads, and analytics on the go.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing" id="pricing">
+    <h2>Simple Pricing</h2>
+    <div class="pricing-cards">
+      <div class="pricing-card">
+        <h3>Starter</h3>
+        <div class="price">$49<span>/month</span></div>
+        <ul>
+          <li>1 AI phone number</li>
+          <li>100 calls/month</li>
+          <li>Unlimited SMS</li>
+          <li>Calendar sync</li>
+          <li>Push notifications</li>
+          <li>Mobile dashboard</li>
+        </ul>
+        <a href="#" class="btn btn-white" style="background:#6C63FF;color:white;width:100%;">Coming Soon</a>
+      </div>
+      <div class="pricing-card featured">
+        <h3>Professional</h3>
+        <div class="price">$99<span>/month</span></div>
+        <ul>
+          <li>Everything in Starter</li>
+          <li>300 calls/month</li>
+          <li>Call recordings</li>
+          <li>Advanced analytics</li>
+          <li>Lead scoring</li>
+          <li>Priority support</li>
+        </ul>
+        <a href="#" class="btn btn-white" style="background:#6C63FF;color:white;width:100%;">Coming Soon</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+      <a href="/aup">Acceptable Use Policy</a>
+      <a href="/gdpr">Data & GDPR</a>
+      <a href="/cookies">Cookie Policy</a>
+      <a href="mailto:support@ai-secretary.com">Contact Support</a>
+    </div>
+    <p>&copy; 2026 AI Secretary by Natashapp. All rights reserved.</p>
+    <p style="margin-top:8px;">Built for busy professionals who cannot afford to miss a single customer call.</p>
+  </footer>
+
+</body>
+</html>
